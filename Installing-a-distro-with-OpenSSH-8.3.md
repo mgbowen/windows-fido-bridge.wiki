@@ -12,7 +12,6 @@ deb http://security.debian.org/debian-security bullseye-security main
 EOF
 
 sudo apt update
-sudo apt upgrade
 sudo apt full-upgrade
 sudo apt autoremove --purge
 ```
